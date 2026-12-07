@@ -52,7 +52,7 @@ alt="external-Hi-miscellany-texts-and-badges-bearicons-outline-color-bearicons" 
 ### Github stats
 <div id="header" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ngocdai101004&&count_private=false&show_icons=true&theme=dark&line_height=27&v=5" alt="Tran Ngoc Dai's GitHub Stats" />
+<img src="https://streak-stats.demolab.com?user=ngocdai101004&theme=dark" alt="Tran Ngoc Dai's GitHub Streak" />
 </div>
 
 
